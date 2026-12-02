@@ -1,0 +1,43 @@
+# Counting zones / lines for test videos
+# Coordinates are normalized (0.0 to 1.0) [[x1, y1], [x2, y2]]
+
+default:
+  type: line
+  auto: true
+  direction: bidirectional
+
+# Bangalore crowded city traffic
+video_crowded_city:
+  type: line
+  coords: [[0.05, 0.62], [0.95, 0.62]]
+  direction: bidirectional
+
+# High pole highway CCTV
+video_cctv_highway:
+  type: line
+  coords: [[0.08, 0.58], [0.92, 0.58]]
+  direction: bidirectional
+
+# Fixed IP camera junction
+video_cctv_junction:
+  type: line
+  coords: [[0.10, 0.65], [0.90, 0.65]]
+  direction: bidirectional
+
+# Top-down aerial drone view
+video_drone_traffic:
+  type: line
+  coords: [[0.05, 0.50], [0.95, 0.50]]
+  direction: bidirectional
+
+# Night low light traffic
+video_night_traffic:
+  type: line
+  coords: [[0.05, 0.60], [0.95, 0.60]]
+  direction: bidirectional
+
+# User input video
+my_traffic_video:
+  type: line
+  coords: [[0.05, 0.40], [0.95, 0.40]]
+  direction: bidirectional

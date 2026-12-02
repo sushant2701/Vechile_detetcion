@@ -1,0 +1,12 @@
+.env
+data/
+runs/
+models/
+.venv/
+__pycache__/
+*.pyc
+results/review/
+test_videos/*.mp4
+*.pt
+*.mp4
+*.avi

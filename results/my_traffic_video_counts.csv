@@ -1,0 +1,11 @@
+class,count
+car,1
+motorcycle,3
+auto_rickshaw,1
+e_rickshaw,0
+bus,0
+truck,1
+mini_truck,1
+tractor,0
+bicycle,0
+cycle_rickshaw,0

@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+ultralytics
+supervision
+opencv-python
+roboflow
+kaggle
+python-dotenv
+yt-dlp
+pyyaml
+pandas
+scipy
+matplotlib
+tqdm

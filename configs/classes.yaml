@@ -1,0 +1,109 @@
+# Target classes for Indian Vehicle Detection, Tracking and Counting
+classes:
+  0: car
+  1: motorcycle
+  2: auto_rickshaw
+  3: e_rickshaw
+  4: bus
+  5: truck
+  6: mini_truck
+  7: tractor
+  8: bicycle
+  9: cycle_rickshaw
+
+names:
+  - car
+  - motorcycle
+  - auto_rickshaw
+  - e_rickshaw
+  - bus
+  - truck
+  - mini_truck
+  - tractor
+  - bicycle
+  - cycle_rickshaw
+
+nc: 10
+
+# Mapping synonyms and variations from source datasets
+class_mapping:
+  # Car variants
+  car: car
+  cars: car
+  sedan: car
+  suv: car
+  van: car
+  jeep: car
+  taxi: car
+  automobile: car
+  vehicle: car
+
+  # Motorcycle / Two-wheeler
+  motorcycle: motorcycle
+  motorbike: motorcycle
+  motor_bike: motorcycle
+  bike: motorcycle
+  scooter: motorcycle
+  two_wheeler: motorcycle
+  two-wheeler: motorcycle
+  two wheeler: motorcycle
+
+  # Auto Rickshaw (Three-wheeler ICE)
+  auto_rickshaw: auto_rickshaw
+  auto-rickshaw: auto_rickshaw
+  autorickshaw: auto_rickshaw
+  auto: auto_rickshaw
+  three_wheeler: auto_rickshaw
+  three-wheeler: auto_rickshaw
+  three wheeler: auto_rickshaw
+  tuk_tuk: auto_rickshaw
+  tuktuk: auto_rickshaw
+  rickshaw: auto_rickshaw
+
+  # E-Rickshaw (Electric passenger/cargo three wheeler / toto)
+  e_rickshaw: e_rickshaw
+  e-rickshaw: e_rickshaw
+  erickshaw: e_rickshaw
+  toto: e_rickshaw
+  electric_rickshaw: e_rickshaw
+  e_rick: e_rickshaw
+
+  # Bus
+  bus: bus
+  buses: bus
+  mini_bus: bus
+  minibus: bus
+
+  # Truck (Heavy commercial vehicle)
+  truck: truck
+  lorry: truck
+  heavy_truck: truck
+  dumper: truck
+  tipper: truck
+  trailer: truck
+  container: truck
+
+  # Mini Truck (Light commercial vehicle / tempo / pickup / chhota hathi)
+  mini_truck: mini_truck
+  mini-truck: mini_truck
+  minitruck: mini_truck
+  pickup: mini_truck
+  pick_up: mini_truck
+  tempo: mini_truck
+  chota_hathi: mini_truck
+  lcv: mini_truck
+
+  # Tractor
+  tractor: tractor
+  farm_tractor: tractor
+
+  # Bicycle
+  bicycle: bicycle
+  cycle: bicycle
+  push_bike: bicycle
+
+  # Cycle Rickshaw (Manually pedaled rickshaw)
+  cycle_rickshaw: cycle_rickshaw
+  cycle-rickshaw: cycle_rickshaw
+  cyclerickshaw: cycle_rickshaw
+  pedicab: cycle_rickshaw

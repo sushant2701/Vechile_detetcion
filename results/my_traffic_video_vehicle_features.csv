@@ -1,0 +1,8 @@
+track_id,class,direction,crossed_frame,crossed_time_sec,track_frames,avg_width_px,avg_height_px,aspect_ratio,avg_confidence
+145,motorcycle,inflow,161,12.91,10,186.8,196.5,0.95,0.787
+684,car,inflow,1249,100.19,8,319.9,303.9,1.05,0.835
+1882,motorcycle,inflow,2937,235.59,15,282.4,287.6,0.98,0.824
+1911,motorcycle,inflow,3020,242.25,12,226.5,217.1,1.04,0.832
+1893,mini_truck,outflow,3311,265.59,302,250.9,187.4,1.34,0.391
+2211,auto_rickshaw,inflow,3389,271.84,19,247.8,331.2,0.75,0.854
+2898,truck,outflow,4280,343.32,89,393.7,207.5,1.9,0.748
